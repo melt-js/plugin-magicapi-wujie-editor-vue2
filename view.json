@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 3,
+  "kind": "view",
+  "id": "plugin-magicapi-wujie-editor-vue2",
+  "name": "magic-api 控制台（v1.7.5）",
+  "description": "把 magic-api v1.7.5 的 Vue2 控制台以隔离运行时方式接入 Coolma Vue3 远程视图宿主。",
+  "compatibility": {
+    "hostId": "coolma.desktop.vue3",
+    "viewApiRange": "^1.0.0",
+    "runtime": "vue3",
+    "vueRange": ">=3.5.0 <4.0.0"
+  },
+  "targets": [
+    {
+      "id": "window",
+      "layout": "MagicApiEditorLayout",
+      "role": "view",
+      "required": true,
+      "description": "接管顶栏下方内容区，渲染 magic-api 控制台"
+    }
+  ],
+  "entry": {
+    "title": "magic-api 控制台",
+    "icon": "api",
+    "order": 3
+  },
+  "capabilities": [],
+  "exports": {
+    "viewDefinition": "viewDefinition",
+    "layout": "MagicApiEditorLayout"
+  },
+  "slots": [],
+  "assets": [],
+  "attribution": {
+    "upstream": "https://gitee.com/ssssssss-team/magic-api",
+    "author": "小东",
+    "version": "1.7.5",
+    "revision": "6249077cf3b63d91a4a12921814c436fffece525"
+  },
+  "distribution": {
+    "visibility": "public",
+    "channel": "sftp",
+    "publish": true,
+    "offline": true
+  },
+  "license": {
+    "code": "MIT",
+    "note": "保留上游许可证与版权声明。"
+  },
+  "version": "1.7.5"
+}

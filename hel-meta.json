@@ -1,0 +1,61 @@
+{
+  "app": {
+    "name": "plugin-magicapi-wujie-editor-vue2",
+    "app_group_name": "plugin-magicapi-wujie-editor-vue2",
+    "git_repo_url": "https://gitee.com/ssssssss-team/magic-api",
+    "online_version": "1.7.5",
+    "build_version": "1.7.5",
+    "platform": "sftp",
+    "create_at": "2026-12-06T05:02:18.610Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "",
+    "sub_app_version": "plugin-magicapi-wujie-editor-vue2@1.7.5",
+    "version_tag": "1.7.5",
+    "src_map": {
+      "webDirPath": "https://melt-js.github.io/plugin-magicapi-wujie-editor-vue2/",
+      "htmlIndexSrc": "",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [
+        "https://melt-js.github.io/plugin-magicapi-wujie-editor-vue2/assets/style.css?v=1.7.5"
+      ],
+      "chunkJsSrcList": [
+        "https://melt-js.github.io/plugin-magicapi-wujie-editor-vue2/assets/index.js?v=1.7.5"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/plugin-magicapi-wujie-editor-vue2/assets/index.js?v=1.7.5",
+            "defer": "defer"
+          }
+        }
+      ],
+      "bodyAssetList": []
+    },
+    "html_content": "",
+    "create_at": "2026-12-06T05:02:18.610Z",
+    "desc": "magic-api v1.7.5 console 的 HEL 远程视图（Vue3 外壳 + 隔离 Vue2 运行时）",
+    "view": {
+      "schema_version": 3,
+      "kind": "view",
+      "descriptor_url": "https://melt-js.github.io/plugin-magicapi-wujie-editor-vue2/view.json",
+      "descriptor_sha256": "56ccb910e2419cef5d5002ec41d6e6f3c29f864fddd0e95d07e161df541c0d34",
+      "id": "plugin-magicapi-wujie-editor-vue2",
+      "runtime": "vue3",
+      "view_api_range": "^1.0.0",
+      "targets": [
+        "window"
+      ],
+      "export_name": "viewDefinition"
+    }
+  }
+}
